@@ -12,6 +12,13 @@ from langchain_community.vectorstores import FAISS
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_core.prompts import ChatPromptTemplate
 
+# LangSmith automatic tracing
+
+os.environ["LANGSMITH_TRACING"] = "true"
+
+os.environ["LANGSMITH_PROJECT"] = (
+    "Multi-PDF-RAG-Project"
+)
 
 # ==========================================
 # 1. APPLICATION CONFIGURATION
